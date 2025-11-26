@@ -1,0 +1,332 @@
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.parent_container {
+    background-image: url('general_background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.parent_container .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_links {
+    display: flex;
+    justify-content: space-evenly;
+    width: 60%;
+    padding: 15px;
+}
+
+.nav_links a {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    transition: 0.2s ease-in-out;
+}
+
+.nav_links a:hover {
+    transform: scale(1.2);
+    color: rgb(160, 69, 202);
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.main .section_1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main .section_1 .left_section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main .section_1 .right_section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.main .section_1 .left_section .description {
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.705);
+    width: 50%;
+    font-size: 20px;
+    color: white;
+}
+
+.main .section_1 .left_section .description span {
+    font-style: italic;
+    color: rgb(195, 196, 255);
+    font-size: 24px;
+    text-shadow: 1px 1px 1px rgb(0, 217, 255);
+}
+
+.main .section_1 .right_section img {
+    max-width: 70%;
+    border-radius: 50%;
+}
+
+.main .section_1 .left_section .logo_header {
+    font-size: 60px;
+    color: white;
+}
+
+.main .section_2 {
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main .section_2 .project_header {
+    font-size: 48px;
+    padding-bottom: 1rem;
+    color: white;
+}
+
+.main .section_2 .project_products {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.main .section_2 .project_products .product_cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.main .section_2 .project_products .product_cards .left_card {
+    display: flex;
+    flex: 50%;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.main .section_2 .project_products .product_cards .right_card {
+    display: flex;
+    flex: 50%;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.main .section_2 .project_products img {
+    border-radius: 18px;
+    max-width: 40%;
+    height: auto;
+    transition: 0.2s ease-in-out;
+    box-shadow: 3px 3px 10px 2px rgb(0, 0, 0);
+}
+
+.main .section_2 .project_products img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: -1px -1px 10px 1px white;
+}
+
+.parent_container .container .footer_links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 50%;
+    padding: 15px;
+    margin-top: 4rem;
+    background-color: rgba(0, 0, 0, 0.452);
+    box-shadow: 3px 3px 10px 1px;
+}
+
+.parent_container .container .footer_links .home, a {
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    margin-top: 25px;
+}
+
+.parent_container .container .footer_links .socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.parent_container .container .footer_links .socials a, p {
+    font-size: 25px;
+    color: white;
+    transition: 0.2s ease-in-out;
+}
+
+
+.parent_container .container .footer_links .socials a {
+    padding: 5px;
+}
+
+.socials a:hover {
+    transform: scale(1.2);
+}
+
+.parent_container .container .footer_links .contact {
+    display: flex;
+    flex-direction: column;
+    font-size: 25px;
+    color: white;
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .main .section_1 .left_section .logo_header {
+        font-size: 40px;
+    }
+
+    .main .section_1 .left_section .description {
+        font-size: 17px;
+    }
+
+    .main .section_1 .left_section .description span {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+    .main .section_1 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .main .section_1 .right_section img {
+        max-width: 50%;
+    }
+
+    .main .section_1 .left_section .logo_header {
+        font-size: 35px;
+    }
+
+    .main .section_1 .left_section .description {
+        font-size: 16px;
+    }
+
+    .main .section_1 .left_section .description span {
+        font-size: 20px;
+    }
+
+    .parent_container .container .footer_links {
+        justify-content: space-between;
+        width: 80%;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .main .section_1 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .nav_links {
+        justify-content: space-between;
+    }
+
+    .main .section_1 .right_section img {
+        max-width: 45%;
+    }
+
+    .main .section_1 .left_section .logo_header {
+        font-size: 30px;
+    }
+
+    .main .section_1 .left_section .description {
+        font-size: 16px;
+    }
+
+    .main .section_1 .left_section .description span {
+        font-size: 20px;
+    }
+
+    .main .section_2 .project_header {
+        font-size: 30px;
+    }
+
+    .main .section_2 .project_products .product_cards {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .parent_container .container .footer_links {
+        justify-content: space-between;
+        width: 80%;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .main .section_1 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .nav_links {
+        justify-content: space-between;
+    }
+
+    .nav_links a {
+        font-size: 14px;
+    }
+
+    .main .section_1 .right_section img {
+        max-width: 40%;
+    }
+
+    .main .section_1 .left_section .logo_header {
+        font-size: 25px;
+    }
+
+    .main .section_1 .left_section .description {
+        font-size: 11px;
+    }
+
+    .main .section_1 .left_section .description span {
+        font-size: 13px;
+    }
+
+    .main .section_2 .project_header {
+        font-size: 25px;
+    }
+
+    .main .section_2 .project_products .product_cards {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .parent_container .container .footer_links {
+        justify-content: space-between;
+        width: 80%;
+    }
+
+    .parent_container .container .footer_links .home, a {
+        font-size: 12px;
+        margin-top: 12px;
+    }
+
+    .parent_container .container .footer_links .socials a, p {
+    font-size: 12px;
+}
+}
